@@ -16,9 +16,7 @@ class Product(models.Model):
     price=models.IntegerField()
     stock=models.IntegerField()
     available=models.BooleanField(default=True)
-
     category=models.ForeignKey(Category,on_delete=models.CASCADE,related_name='products')
-
     created=models.DateTimeField(auto_now_add=True)
     updated=models.DateTimeField(auto_now=True)
 
